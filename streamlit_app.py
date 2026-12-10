@@ -195,9 +195,9 @@ st.markdown(
 st.markdown('<div class="control-card">', unsafe_allow_html=True)
 left_col, right_col = st.columns(2)
 with left_col:
-    slope = st.slider("기울기  a", min_value=-5.0, max_value=5.0, value=1.0, step=0.1)
+    slope = st.slider("기울기  a", min_value=-5, max_value=5, value=1, step=1)
 with right_col:
-    intercept = st.slider("y절편  b", min_value=-10.0, max_value=10.0, value=0.0, step=0.5)
+    intercept = st.slider("y절편  b", min_value=-10, max_value=10, value=0, step=1)
 st.markdown("</div>", unsafe_allow_html=True)
 
 st.markdown(
